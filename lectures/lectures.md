@@ -23,6 +23,7 @@ This page lists the lecture notebooks.
 - [Lecture 19](lecture19)
 - [Lecture 20](lecture20)
 - [Lecture 21](lecture21)
+- [Lecture 22](lecture22)
 <!--
 - [Lecture 18 - (ST: Diffusion)](https://drive.google.com/file/d/1XZvZZV6Fgp7tVaTMXKpd1CHzu1FVFsJc/view?usp=sharing)
 - [Lecture 19](lecture19)
